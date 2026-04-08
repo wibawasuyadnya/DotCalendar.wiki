@@ -39,7 +39,7 @@ This happens when running from Xcode. Build with `./build.sh` and the correct ic
 ### The wallpaper didn't update at midnight
  
 - If your Mac was asleep, the update happens on wake
-- Check Console.app for logs with subsystem `com.aguswibawa.dotcalendar`
+- Check Console.app for logs with subsystem `com.{user}.dotcalendar`
 - Try clicking **Update** manually in the menu bar popover
  
 ## Privacy & Security
