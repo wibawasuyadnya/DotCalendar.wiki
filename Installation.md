@@ -1,4 +1,4 @@
-## From DMG (Recommended)
+     ## From DMG (Recommended)
       
        1. Download `DotCalendar.dmg` from the [Releases](https://github.com/wibawasuyadnya/DotCalendar/releases) page
        2. Open the DMG file
