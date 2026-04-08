@@ -1,5 +1,3 @@
- # Installation   
-
  ## From DMG (Recommended)   
 
  1. Download `DotCalendar.dmg` from the [Releases](https://github.com/wibawasuyadnya/DotCalendar/releases) page
