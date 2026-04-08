@@ -1,0 +1,11 @@
+       1 # Welcome to the DotCalendar wiki!                                                                                                                                                                          
+       2                                                                                  
+       3 DotCalendar is a lightweight macOS menu bar app that generates a dynamic GitHub-style dot calendar wallpaper. Each dot represents a day of the year — past days are filled, today is highlighted, and       
+          future days are dimmed.                                                                                                                                                                                    
+       4                                                                                                                                                                                                             
+       5 The wallpaper automatically switches between light and dark variants based on your system appearance.                                                                                                       
+       6                                                                                                                                                                                                             
+       7 ## Pages                                                                                                                                                                                                  
+       8                                                                                                                                                                                                             
+       9 - [Installation](Installation) — How to install from DMG or build from source                                                                                                                             
+      10 - [Usage Guide](Usage-Guide) — How to use the app and customize settings
