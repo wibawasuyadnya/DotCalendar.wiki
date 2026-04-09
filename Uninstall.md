@@ -15,7 +15,7 @@
  rm -f ~/Library/Application\ Support/com.apple.wallpaper/aerials/thumbnails/DOTCAL-001.png
   
  # Remove preferences
- defaults delete com.aguswibawa.dotcalendar 2>/dev/null
+ defaults delete com.{user}.dotcalendar 2>/dev/null
  ```
   
  ## Remove from Login Items
